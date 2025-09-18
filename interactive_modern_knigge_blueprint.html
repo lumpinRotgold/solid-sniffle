@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interaktives Blueprint — Moderner Knigge</title>
+  <style>
+    :root{--bg:#0b1020;--card:#0f1724;--muted:#9aa4b2;--accent:#7c4dff}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background:linear-gradient(180deg,#071028 0%, #081225 60%); color:#e6eef8}
+    header{padding:18px 24px;border-bottom:1px solid rgba(255,255,255,0.03);display:flex;gap:12px;align-items:center}
+    h1{font-size:18px;margin:0}
+    .container{display:grid;grid-template-columns:1fr;gap:18px;padding:20px}
+    .card{background:rgba(255,255,255,0.02);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .toolbar{display:flex;gap:8px;align-items:center}
+    button{background:var(--accent);border:none;color:white;padding:8px 12px;border-radius:8px;cursor:pointer}
+    button.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+    #diagram{min-height:640px;padding:12px}
+    footer{padding:12px 24px;color:var(--muted);font-size:13px}
+    .controls{display:flex;gap:8px;align-items:center}
+    label{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7v6c0 5 4 9 10 9s10-4 10-9V7l-10-5z" stroke="#7c4dff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div>
+      <h1>Interaktives Blueprint — Moderner Knigge</h1>
+      <div style="font-size:13px;color:var(--muted)">Interaktives Mermaid-Diagramm · Export als SVG/PNG · Einbettbar als Link</div>
+    </div>
+    <div style="margin-left:auto" class="toolbar">
+      <div class="controls">
+        <label for="theme">Theme</label>
+        <select id="theme" style="background:transparent;color:inherit;border-radius:8px;padding:6px;border:1px solid rgba(255,255,255,0.04)">
+          <option value="default">Default</option>
+          <option value="forest">Forest</option>
+          <option value="dark">Dark</option>
+          <option value="neutral">Neutral</option>
+        </select>
+      </div>
+      <button id="renderBtn">Rendern</button>
+      <button id="exportSVG" class="ghost">SVG export</button>
+      <button id="exportPNG" class="ghost">PNG export</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div id="diagram" class="card">
+<pre class="mermaid">graph TB
+    %% Theoretische Grundlagen (obere Ebene)
+    subgraph THEORY ["🧠 THEORETISCHE FUNDAMENTE"]
+        KANT["Kant: Menschenwürde & Aufklärung"]
+        ARENDT["Arendt: Politische Verantwortung"]
+        HABERMAS["Habermas: Diskursethik"]
+        BIRKENBIHL["Birkenbihl: Emulationslernen"]
+        KNIGGE["Knigge: Sozialer Umgang"]
+    end
+
+    %% Fünf Kerndimensionen (zentrale Ebene)
+    subgraph DIMENSIONS ["🌟 FÜNF ENTWICKLUNGSDIMENSIONEN"]
+        SELF["🎭 Selbstreflexion<br/>Eigene Denkmuster erkennen"]
+        COMM["🗣️ Kommunikation<br/>Respektvolle Gesprächsführung"]
+        CULTURE["🌍 Kulturelle Sensibilität<br/>Vielfalt wertschätzen"]
+        CONFLICT["🧩 Konfliktfähigkeit<br/>Konstruktive Auseinandersetzung"]
+        RESP["🌱 Verantwortung<br/>Gesellschaftliche Wirkung"]
+    end
+
+    %% Altersstufen (mittlere Ebene)
+    subgraph AGES ["📚 ALTERSSTUFEN & METHODEN"]
+        AGE1["6-10 Jahre<br/>Grundlagen durch Nachahmung<br/>Gruppenspiele, einfache Regeln"]
+        AGE2["11-14 Jahre<br/>Kritisches Hinterfragen<br/>Experimente, Perspektivwechsel"]
+        AGE3["15-18 Jahre<br/>Diskursfähigkeit entwickeln<br/>Ethische Dilemmata, Projekte"]
+        AGE4["18+ Jahre<br/>Eigenständige Moral<br/>Mentoring, Peer-Learning"]
+    end
+
+    %% Gesellschaftliche Anwendung (untere Ebene)
+    subgraph SOCIETY ["🏛️ GESELLSCHAFTLICHE HERAUSFORDERUNGEN"]
+        DEMO["Demokratische Teilhabe<br/>vs. Autoritarismus"]
+        SOCIAL["Sozialstaat<br/>vs. Profitorientierung"]
+        GLOBAL["Lokale Verantwortung<br/>vs. Globalisierung"]
+        MEDIA["Medienkompetenz<br/>vs. Desinformation"]
+    end
+
+    %% Praktische Umsetzung (rechte Seite)
+    subgraph PRACTICE ["⚙️ UMSETZUNGSMETHODEN"]
+        WORKSHOP["Workshops & Projektarbeit"]
+        MENTOR["Mentoring & Peer-Learning"]
+        EXPERIMENT["Sozialpsychologische Experimente<br/>(Milgram, Asch adaptiert)"]
+        REFLECTION["Reflexionsübungen & Diskurs"]
+    end
+
+    %% Bewertung & Feedback (linke Seite)
+    subgraph ASSESSMENT ["📊 BEWERTUNG & ENTWICKLUNG"]
+        PORTFOLIO["Lernportfolio statt Noten"]
+        PEER["360°-Feedback von Peers"]
+        GROWTH["Wachstumsorientierung"]
+        ETHICS["Ethische Fallstudien"]
+    end
+
+    %% Verbindungen zwischen den Theorien und Dimensionen
+    KANT --> SELF
+    ARENDT --> RESP
+    HABERMAS --> COMM
+    BIRKENBIHL --> CULTURE
+    KNIGGE --> CONFLICT
+
+    %% Dimensionen zu Altersstufen
+    SELF --> AGE1
+    COMM --> AGE2
+    CULTURE --> AGE3
+    CONFLICT --> AGE4
+    RESP --> AGE4
+
+    %% Altersstufen zu gesellschaftlichen Herausforderungen
+    AGE1 --> DEMO
+    AGE2 --> SOCIAL
+    AGE3 --> GLOBAL
+    AGE4 --> MEDIA
+
+    %% Verbindungen zu Umsetzungsmethoden
+    DIMENSIONS --> PRACTICE
+    WORKSHOP --> AGE2
+    MENTOR --> AGE4
+    EXPERIMENT --> AGE3
+    REFLECTION --> AGE1
+
+    %% Verbindungen zu Bewertung
+    AGES --> ASSESSMENT
+    PORTFOLIO --> GROWTH
+    PEER --> ETHICS
+    
+    %% Feedback-Schleifen (geschlossenes System)
+    ASSESSMENT --> DIMENSIONS
+    SOCIETY --> THEORY
+    PRACTICE --> ASSESSMENT
+
+    %% Zentrale Wechselwirkung
+    subgraph CENTER ["🎯 KERNZIEL"]
+        GOAL["Mündige Bürger:<br/>Reflexiv, kooperativ,<br/>verantwortlich"]
+    end
+    
+    DIMENSIONS --> GOAL
+    GOAL --> SOCIETY
+</pre>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Anleitung</h3>
+      <ol>
+        <li>Wähle ein Theme (oben) und klicke <strong>Rendern</strong>.</li>
+        <li>Nach dem Rendern kannst du das Diagramm als <em>SVG</em> oder <em>PNG</em> herunterladen.</li>
+        <li>Zum Einbinden in Discord: Lade die SVG/PNG hoch oder hoste die HTML-Datei und poste den Link.</li>
+      </ol>
+      <p style="color:var(--muted)">Hinweis: Discord zeigt keine interaktiven Skripte in Embed-Previews. Lade das Bild hoch oder hoste die HTML-Datei extern (z. B. GitHub Pages, Netlify) und poste den Link in Discord.</p>
+    </section>
+
+    <section class="card">
+      <h3>Optionen & Hinweise</h3>
+      <ul>
+        <li>Das Diagramm ist responsive; bei sehr großen Diagrammen werden Scrolling-Elemente angezeigt.</li>
+        <li>Du kannst die Mermaid-Definition anpassen und neu rendern.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h3>Debug / Raw</h3>
+      <textarea id="raw" style="width:100%;height:160px;border-radius:8px;padding:10px;background:rgba(0,0,0,0.25);color:#e6eef8;border:1px solid rgba(255,255,255,0.03)"></textarea>
+    </section>
+
+    <section class="card">
+      <h3>Export & Aktionen</h3>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button id="downloadSVG">Herunterladen (SVG)</button>
+        <button id="downloadPNG" class="ghost">Herunterladen (PNG)</button>
+        <button id="copyMermaid" class="ghost">Mermaid kopieren</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Erstellt: Interaktives Blueprint — Moderner Knigge · Diagramm basiert auf Nutzer-Input und theoretischen Quellen.
+  </footer>
+
+  <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+  <script>
+    // Initialisierung
+    mermaid.initialize({ startOnLoad: true, theme: 'default', securityLevel: 'loose' });
+
+    const renderBtn = document.getElementById('renderBtn');
+    const themeSel = document.getElementById('theme');
+    const raw = document.getElementById('raw');
+
+    // populate textarea with initial mermaid code
+    raw.value = document.querySelector('.mermaid').textContent.trim();
+
+    renderBtn.addEventListener('click', ()=>{
+      const code = raw.value;
+      // replace pre content
+      document.querySelector('.mermaid').textContent = code;
+      mermaid.initialize({ theme: themeSel.value, startOnLoad: true, securityLevel: 'loose' });
+      // re-render explicitly
+      mermaid.init(undefined, document.querySelectorAll('.mermaid'));
+    });
+
+    document.getElementById('downloadSVG').addEventListener('click', async ()=>{
+      try{
+        const svgEl = document.querySelector('#diagram svg');
+        if(!svgEl){ alert('Bitte zuerst Rendern klicken.'); return; }
+        const serializer = new XMLSerializer();
+        const svgStr = serializer.serializeToString(svgEl);
+        const blob = new Blob([svgStr], {type:'image/svg+xml;charset=utf-8'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a'); a.href = url; a.download = 'modern_knigge_blueprint.svg'; document.body.appendChild(a); a.click(); a.remove();
+      }catch(e){console.error(e);alert('Fehler beim Export.');}
+    });
+
+    document.getElementById('downloadPNG').addEventListener('click', async ()=>{
+      try{
+        const svgEl = document.querySelector('#diagram svg');
+        if(!svgEl){ alert('Bitte zuerst Rendern klicken.'); return; }
+        const serializer = new XMLSerializer();
+        const svgStr = serializer.serializeToString(svgEl);
+        const img = new Image();
+        const svgBlob = new Blob([svgStr], {type:'image/svg+xml;charset=utf-8'});
+        const url = URL.createObjectURL(svgBlob);
+        img.onload = ()=>{
+          const canvas = document.createElement('canvas');
+          canvas.width = img.width; canvas.height = img.height;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img,0,0);
+          canvas.toBlob((blob)=>{
+            const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'modern_knigge_blueprint.png'; document.body.appendChild(a); a.click(); a.remove();
+          });
+        };
+        img.src = url;
+      }catch(e){console.error(e);alert('Fehler beim PNG-Export.');}
+    });
+
+    document.getElementById('copyMermaid').addEventListener('click', ()=>{
+      navigator.clipboard.writeText(raw.value).then(()=>alert('Mermaid-Code in die Zwischenablage kopiert.'));
+    });
+
+    // quick render on load
+    window.addEventListener('load', ()=>{
+      mermaid.init(undefined, document.querySelectorAll('.mermaid'));
+    });
+  </script>
+</body>
+</html>
